@@ -4,6 +4,8 @@ from app.routers import users, listas, productos
 from app.models import models
 from app.routers import auth as au
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 Base.metadata.create_all(bind=engine)
